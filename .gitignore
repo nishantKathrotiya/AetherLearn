@@ -5,8 +5,8 @@
 ./Server/node_module
 ./Server/TestServer
 node_modules
-.env
 ./TestServer
 TestServer
 ./Server/.env
 Server/.env
+config.bat
